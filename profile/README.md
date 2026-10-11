@@ -18,7 +18,7 @@ automation patterns over time.
 ## Public Links
 
 - Website: https://noxorigin.com
-- Contact: hello@noxorigin.com
+- Contact: support@noxorigin.com
 
 ## Positioning
 
